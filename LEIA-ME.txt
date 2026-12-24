@@ -1,0 +1,13 @@
+COMO COLOCAR O TOUR NO AR
+
+O tour só funciona publicado em um site. Clicar duas vezes no index.html não abre.
+
+1. Extraia o ZIP. Mantenha todos os arquivos e a pasta "assets" juntos.
+2. Escolha um caminho:
+   - Envie o ZIP para quem cuida do site e peça para colocar em uma pasta.
+   - Use uma hospedagem de arrastar e soltar e arraste a pasta extraída.
+     Algumas apagam o site em 60 minutos se você não criar uma conta.
+   - Coloque os arquivos em uma pasta do seu próprio site.
+3. Abra o endereço da pasta no navegador e confira no celular.
+
+O tour não usa cookies e não faz pedidos para outros sites.
